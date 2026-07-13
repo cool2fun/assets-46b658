@@ -1,0 +1,27 @@
+{
+  "version": 2,
+  "game": "repeat-level",
+  "generatedAt": "2026-07-13T06:42:59.562Z",
+  "chunkSize": 19922944,
+  "assets": {
+    "Build/YG_AmogusEscape.wasm": {
+      "kind": "wasm",
+      "mime": "application/wasm",
+      "size": 19958311,
+      "sha256": "7500c15fc0d984bd268b12aa9738b040f356c4081580e6dd25655dfe2b5fadde",
+      "sourceCompression": "raw",
+      "chunks": [
+        {
+          "path": "_unity_chunks/wasm-7500c15fc0d984bd/part-000.bin",
+          "size": 19922944,
+          "sha256": "da16f119e84f849c1e345c22b01b52af0df5a9b41a7b8ae86e2149e38479e841"
+        },
+        {
+          "path": "_unity_chunks/wasm-7500c15fc0d984bd/part-001.bin",
+          "size": 35367,
+          "sha256": "fbe58e3ae5b282f1b5bf5e529126ba59dc1b3be3730c772dcd32a462744ffc32"
+        }
+      ]
+    }
+  }
+}
